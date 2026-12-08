@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app">
     <sys_app action="INSERT_OR_UPDATE">
         <active>true</active>
+        <application_runtime_policy>none</application_runtime_policy>
         <can_edit_in_studio>true</can_edit_in_studio>
         <enforce_license>log</enforce_license>
         <guided_setup_guid/>
@@ -17,12 +18,14 @@
         <menu/>
         <name>Demo Beta WORK IN PROGRESS</name>
         <package_json/>
+        <package_resolver_version>1.0.0</package_resolver_version>
         <private>false</private>
         <restrict_table_access>false</restrict_table_access>
         <runtime_access_tracking>permissive</runtime_access_tracking>
         <scope>x_snc_demo_beta</scope>
         <scoped_administration>false</scoped_administration>
         <short_description>This is Demo Beta</short_description>
+        <sn_managed>false</sn_managed>
         <source>x_snc_demo_beta</source>
         <store_correlation_id/>
         <store_url/>
@@ -48,6 +51,7 @@
         <x_snc_devtools_repo_url>https://github.com/saschawildgrube/servicenow-demo-beta.git</x_snc_devtools_repo_url>
         <x_snc_devtools_showstopper>false</x_snc_devtools_showstopper>
         <x_snc_devtools_showstopper_details/>
+        <x_snc_devtools_type/>
     </sys_app>
     <sys_translated_text action="delete_multiple" query="documentkey=020f7e8c1bf6b110eca2777d8b4bcbe8"/>
 </record_update>
