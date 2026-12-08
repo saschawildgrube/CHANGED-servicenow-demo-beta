@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 11:42:31</sys_created_on>
+        <sys_id>fba52e959309db102d44be7a6aba108c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_demo_beta_manual.admin</sys_name>
+        <sys_package display_value="Demo Beta WORK IN PROGRESS" source="x_snc_demo_beta">020f7e8c1bf6b110eca2777d8b4bcbe8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Demo Beta WORK IN PROGRESS">020f7e8c1bf6b110eca2777d8b4bcbe8</sys_scope>
+        <sys_security_acl display_value="x_snc_demo_beta_manual">17a52e959309db102d44be7a6aba102c</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_fba52e959309db102d44be7a6aba108c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 11:42:31</sys_updated_on>
+        <sys_user_role display_value="admin" name="admin">2831a114c611228501d4ea6c309d626d</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
